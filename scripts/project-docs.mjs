@@ -17,7 +17,7 @@ async function markdownFiles(directory) {
 }
 
 function route(file) {
-  return file === "index.md" ? "" : file.replace(/(?:\/index)?\.md$/u, "").toLowerCase();
+  return file === "index.md" ? "" : file.replace(/(?:\/index)?\.md$/u, "").toLowerCase().replace(/\./gu, "");
 }
 
 const reproducibilitySource = "research/cim-002";
