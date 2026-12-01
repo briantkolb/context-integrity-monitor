@@ -7,3 +7,5 @@ site/
 .venv/
 .astro/
 src/content/docs/
+
+public/repro/cim-002/

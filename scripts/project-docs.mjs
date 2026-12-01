@@ -1,5 +1,5 @@
 // Turn the portable Markdown collection into Starlight routes at build time.
-import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
+import { copyFile, mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { dirname, join, posix } from "node:path";
 
 const source = "docs";
@@ -18,6 +18,19 @@ async function markdownFiles(directory) {
 
 function route(file) {
   return file === "index.md" ? "" : file.replace(/(?:\/index)?\.md$/u, "").toLowerCase();
+}
+
+const reproducibilitySource = "research/cim-002";
+const reproducibilityFiles = new Set([
+  "freeze-manifest.json", "replay-selection.json", "score.py",
+  "fixtures/development-cases.jsonl", "fixtures/development-keys.jsonl",
+  "fixtures/heldout-cases.jsonl", "fixtures/heldout-keys.jsonl",
+  "results/development.json", "results/heldout.json", "results/masked-replay.json",
+]);
+for (const file of reproducibilityFiles) {
+  const destination = join("public/repro/cim-002", file);
+  await mkdir(dirname(destination), { recursive: true });
+  await copyFile(join(source, reproducibilitySource, file), destination);
 }
 
 const files = await markdownFiles("");
@@ -58,7 +71,11 @@ for (const file of files) {
       return "](" + base + "/" + (slug ? slug + "/" : "") + fragment + ")";
     },
   );
+  const projected = body.replace(/\]\(([^)\s]+)\)/gu, (original, target) => {
+    if (!file.startsWith(reproducibilitySource + "/") || !reproducibilityFiles.has(target)) return original;
+    return "](" + base + "/repro/cim-002/" + target + ")";
+  });
   const output = join(destination, (route(file) || "index") + ".md");
   await mkdir(dirname(output), { recursive: true });
-  await writeFile(output, "---\ntitle: " + JSON.stringify(heading[1]) + "\n---\n" + citation + body);
+  await writeFile(output, "---\ntitle: " + JSON.stringify(heading[1]) + "\n---\n" + citation + projected);
 }

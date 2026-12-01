@@ -1,0 +1,8 @@
+{
+  "purpose": "Mask six purposively preselected authored scenarios to cover application, duplication, transfer, abstention, harm and unresolved extraction.",
+  "selection": [
+    ["D03", "continue"], ["E03", "continue"], ["S03", "renew"],
+    ["S06", "continue"], ["I05", "renew"], ["I06", "renew"]
+  ],
+  "shuffle_seed": 260201
+}

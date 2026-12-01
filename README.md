@@ -15,3 +15,5 @@ For Obsidian, open this repository directory as a vault and start at `docs/index
 See [licensing and attribution](LICENSE.md).
 
 To preview the documentation, use Node.js 24, run **npm ci --ignore-scripts** and **npm run build**, then use **npm run preview**. Set CIM_BASE and CIM_SITE to reproduce a GitHub project-site prefix. The Pages workflow is manually dispatched after Pages is configured for GitHub Actions.
+
+[CIM-002 findings](docs/research/cim-002/findings.md) and [reproduction materials](docs/research/cim-002/reproduce.md) are available in this edition.

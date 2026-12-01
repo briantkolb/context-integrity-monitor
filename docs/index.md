@@ -9,6 +9,8 @@ How can an agent tell when a fresh context window will help, and how can a succe
 - [Source catalog and citation conventions](sources/index.md)
 - [Existing implementations](research/implementations.md)
 - [Calibration study proposal](research/cim-002-proposal.md)
+- [CIM-002 synthetic findings](research/cim-002/findings.md)
+- [CIM-002 reproduction materials](research/cim-002/reproduce.md)
 - [Experimental protocol template](templates/protocol.md)
 - [Findings template](templates/findings.md)
 - [Handoff template](templates/handoff.md)

@@ -1,0 +1,10 @@
+{
+  "fixtures/development-cases.jsonl": "3243f81cfa76cc7323eb8c2fdc7cabfb3a1efd4379ab6bd9dae803ec193c803d",
+  "fixtures/development-keys.jsonl": "e3967ab23baec49b9730e23470b8bc2cb2d4792e7b456766cc072def123ee61c",
+  "fixtures/heldout-cases.jsonl": "c2ce449b983b01e4b20ec8e8ff8e7cfed8c55bbb0aa93c5e978ae707ffe08b8f",
+  "fixtures/heldout-keys.jsonl": "fa1dd26d6d8fdbc82f93ec6efca885e905e8392a7a5ee79a04bb3dbf2c72b90e",
+  "protocol.md": "ffcf5305cd9a79c450f518b2d07f9ea18946632113f43f940e66f0031291cc07",
+  "replay-selection.json": "d0c469e2c2f6fc5cfb66792ec906ac4fd453e8bd853a9b513a27cee5afc7709e",
+  "results/development.json": "ef83d1615fb3c9ba5174c6dfbb0de658caecfd6ac8ffa0c064a6d7a2c7115f80",
+  "score.py": "d0169e420a4c4ec5e96d31cd397822b176ad5f93394aacec4d337b683378260c"
+}

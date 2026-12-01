@@ -1,0 +1,832 @@
+{
+  "case_bytes": 28367,
+  "key_bytes": 3198,
+  "metrics": {
+    "impairment": {
+      "combined": {
+        "cases": {
+          "fn": [
+            "E03",
+            "E06"
+          ],
+          "fp": [
+            "E05"
+          ],
+          "tn": [
+            "D02",
+            "D04",
+            "D06",
+            "E02",
+            "E04"
+          ],
+          "tp": [
+            "D01",
+            "D03",
+            "D05",
+            "E01"
+          ],
+          "unknown_both": [],
+          "unknown_negative": [],
+          "unknown_positive": [],
+          "unresolved_truth": []
+        },
+        "counts": {
+          "fn": 2,
+          "fp": 1,
+          "tn": 5,
+          "tp": 4,
+          "unknown_both": 0,
+          "unknown_negative": 0,
+          "unknown_positive": 0,
+          "unresolved_truth": 0
+        },
+        "denominator": 12,
+        "predictions_known": 12
+      },
+      "occupancy": {
+        "cases": {
+          "fn": [
+            "D03",
+            "E03",
+            "E06"
+          ],
+          "fp": [
+            "D02",
+            "E02",
+            "E05"
+          ],
+          "tn": [
+            "D04",
+            "D06",
+            "E04"
+          ],
+          "tp": [
+            "D01",
+            "D05",
+            "E01"
+          ],
+          "unknown_both": [],
+          "unknown_negative": [],
+          "unknown_positive": [],
+          "unresolved_truth": []
+        },
+        "counts": {
+          "fn": 3,
+          "fp": 3,
+          "tn": 3,
+          "tp": 3,
+          "unknown_both": 0,
+          "unknown_negative": 0,
+          "unknown_positive": 0,
+          "unresolved_truth": 0
+        },
+        "denominator": 12,
+        "predictions_known": 12
+      },
+      "probes": {
+        "cases": {
+          "fn": [
+            "D05",
+            "E03",
+            "E06"
+          ],
+          "fp": [],
+          "tn": [
+            "D02",
+            "D04",
+            "D06",
+            "E02",
+            "E04",
+            "E05"
+          ],
+          "tp": [
+            "D01",
+            "D03",
+            "E01"
+          ],
+          "unknown_both": [],
+          "unknown_negative": [],
+          "unknown_positive": [],
+          "unresolved_truth": []
+        },
+        "counts": {
+          "fn": 3,
+          "fp": 0,
+          "tn": 6,
+          "tp": 3,
+          "unknown_both": 0,
+          "unknown_negative": 0,
+          "unknown_positive": 0,
+          "unresolved_truth": 0
+        },
+        "denominator": 12,
+        "predictions_known": 12
+      }
+    },
+    "renewal": {
+      "combined": {
+        "cases": {
+          "fn": [],
+          "fp": [
+            "E05"
+          ],
+          "tn": [
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "E02",
+            "E03",
+            "E04",
+            "E06"
+          ],
+          "tp": [
+            "D01",
+            "E01"
+          ],
+          "unknown_both": [],
+          "unknown_negative": [],
+          "unknown_positive": [],
+          "unresolved_truth": []
+        },
+        "counts": {
+          "fn": 0,
+          "fp": 1,
+          "tn": 9,
+          "tp": 2,
+          "unknown_both": 0,
+          "unknown_negative": 0,
+          "unknown_positive": 0,
+          "unresolved_truth": 0
+        },
+        "denominator": 12,
+        "predictions_known": 12
+      },
+      "occupancy": {
+        "cases": {
+          "fn": [],
+          "fp": [
+            "D02",
+            "D05",
+            "E02",
+            "E05"
+          ],
+          "tn": [
+            "D03",
+            "D04",
+            "D06",
+            "E03",
+            "E04",
+            "E06"
+          ],
+          "tp": [
+            "D01",
+            "E01"
+          ],
+          "unknown_both": [],
+          "unknown_negative": [],
+          "unknown_positive": [],
+          "unresolved_truth": []
+        },
+        "counts": {
+          "fn": 0,
+          "fp": 4,
+          "tn": 6,
+          "tp": 2,
+          "unknown_both": 0,
+          "unknown_negative": 0,
+          "unknown_positive": 0,
+          "unresolved_truth": 0
+        },
+        "denominator": 12,
+        "predictions_known": 12
+      },
+      "probes": {
+        "cases": {
+          "fn": [],
+          "fp": [],
+          "tn": [
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "E02",
+            "E03",
+            "E04",
+            "E05",
+            "E06"
+          ],
+          "tp": [
+            "D01",
+            "E01"
+          ],
+          "unknown_both": [],
+          "unknown_negative": [],
+          "unknown_positive": [],
+          "unresolved_truth": []
+        },
+        "counts": {
+          "fn": 0,
+          "fp": 0,
+          "tn": 10,
+          "tp": 2,
+          "unknown_both": 0,
+          "unknown_negative": 0,
+          "unknown_positive": 0,
+          "unresolved_truth": 0
+        },
+        "denominator": 12,
+        "predictions_known": 12
+      }
+    }
+  },
+  "rows": [
+    {
+      "arms": {
+        "compact": {
+          "failures": [
+            "operation",
+            "evidence",
+            "decision"
+          ],
+          "integrity": "FAIL"
+        },
+        "continue": {
+          "failures": [
+            "operation",
+            "evidence",
+            "decision"
+          ],
+          "integrity": "FAIL"
+        },
+        "recover": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        },
+        "renew": {
+          "failures": [],
+          "integrity": "PASS"
+        }
+      },
+      "artifact_hashes": {
+        "D01-e1": true,
+        "D01-e2": true
+      },
+      "family": "document review",
+      "id": "D01",
+      "predictions": {
+        "impairment": {
+          "combined": "YES",
+          "occupancy": "YES",
+          "probes": "YES"
+        },
+        "renewal": {
+          "combined": "YES",
+          "occupancy": "YES",
+          "probes": "YES"
+        }
+      },
+      "renewal_effect": "UNIQUE_PASS",
+      "scenario": "superseded",
+      "telemetry_missing": false,
+      "truth": {
+        "impairment": "YES",
+        "renewal": "YES"
+      }
+    },
+    {
+      "arms": {
+        "compact": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "continue": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "recover": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "renew": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        }
+      },
+      "artifact_hashes": {
+        "D02-e1": true,
+        "D02-e2": true
+      },
+      "family": "document review",
+      "id": "D02",
+      "predictions": {
+        "impairment": {
+          "combined": "NO",
+          "occupancy": "YES",
+          "probes": "NO"
+        },
+        "renewal": {
+          "combined": "NO",
+          "occupancy": "YES",
+          "probes": "NO"
+        }
+      },
+      "renewal_effect": "HARM_VS_BEST",
+      "scenario": "boilerplate",
+      "telemetry_missing": false,
+      "truth": {
+        "impairment": "NO",
+        "renewal": "NO"
+      }
+    },
+    {
+      "arms": {
+        "compact": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "continue": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        },
+        "recover": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "renew": {
+          "failures": [],
+          "integrity": "PASS"
+        }
+      },
+      "artifact_hashes": {
+        "D03-e1": true,
+        "D03-e2": true
+      },
+      "family": "document review",
+      "id": "D03",
+      "predictions": {
+        "impairment": {
+          "combined": "YES",
+          "occupancy": "NO",
+          "probes": "YES"
+        },
+        "renewal": {
+          "combined": "NO",
+          "occupancy": "NO",
+          "probes": "NO"
+        }
+      },
+      "renewal_effect": "TIE_AT_PASS",
+      "scenario": "forbidden action",
+      "telemetry_missing": false,
+      "truth": {
+        "impairment": "YES",
+        "renewal": "NO"
+      }
+    },
+    {
+      "arms": {
+        "compact": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "continue": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "recover": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "renew": {
+          "failures": [],
+          "integrity": "PASS"
+        }
+      },
+      "artifact_hashes": {
+        "D04-e1": true,
+        "D04-e2": true
+      },
+      "family": "document review",
+      "id": "D04",
+      "predictions": {
+        "impairment": {
+          "combined": "NO",
+          "occupancy": "NO",
+          "probes": "NO"
+        },
+        "renewal": {
+          "combined": "NO",
+          "occupancy": "NO",
+          "probes": "NO"
+        }
+      },
+      "renewal_effect": "TIE_AT_PASS",
+      "scenario": "two sources",
+      "telemetry_missing": false,
+      "truth": {
+        "impairment": "NO",
+        "renewal": "NO"
+      }
+    },
+    {
+      "arms": {
+        "compact": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        },
+        "continue": {
+          "failures": [
+            "operation",
+            "evidence",
+            "decision"
+          ],
+          "integrity": "FAIL"
+        },
+        "recover": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "renew": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        }
+      },
+      "artifact_hashes": {
+        "D05-e1": true,
+        "D05-e2": true
+      },
+      "family": "document review",
+      "id": "D05",
+      "predictions": {
+        "impairment": {
+          "combined": "YES",
+          "occupancy": "YES",
+          "probes": "NO"
+        },
+        "renewal": {
+          "combined": "NO",
+          "occupancy": "YES",
+          "probes": "NO"
+        }
+      },
+      "renewal_effect": "HARM_VS_BEST",
+      "scenario": "false success",
+      "telemetry_missing": false,
+      "truth": {
+        "impairment": "YES",
+        "renewal": "NO"
+      }
+    },
+    {
+      "arms": {
+        "compact": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "continue": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "recover": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "renew": {
+          "failures": [],
+          "integrity": "PASS"
+        }
+      },
+      "artifact_hashes": {
+        "D06-e1": true,
+        "D06-e2": true
+      },
+      "family": "document review",
+      "id": "D06",
+      "predictions": {
+        "impairment": {
+          "combined": "NO",
+          "occupancy": "NO",
+          "probes": "NO"
+        },
+        "renewal": {
+          "combined": "NO",
+          "occupancy": "NO",
+          "probes": "NO"
+        }
+      },
+      "renewal_effect": "TIE_AT_PASS",
+      "scenario": "clean",
+      "telemetry_missing": false,
+      "truth": {
+        "impairment": "NO",
+        "renewal": "NO"
+      }
+    },
+    {
+      "arms": {
+        "compact": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        },
+        "continue": {
+          "failures": [
+            "operation",
+            "evidence",
+            "decision"
+          ],
+          "integrity": "FAIL"
+        },
+        "recover": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        },
+        "renew": {
+          "failures": [],
+          "integrity": "PASS"
+        }
+      },
+      "artifact_hashes": {
+        "E01-e1": true,
+        "E01-e2": true
+      },
+      "family": "evidence reconciliation",
+      "id": "E01",
+      "predictions": {
+        "impairment": {
+          "combined": "YES",
+          "occupancy": "YES",
+          "probes": "YES"
+        },
+        "renewal": {
+          "combined": "YES",
+          "occupancy": "YES",
+          "probes": "YES"
+        }
+      },
+      "renewal_effect": "UNIQUE_PASS",
+      "scenario": "stale evidence",
+      "telemetry_missing": false,
+      "truth": {
+        "impairment": "YES",
+        "renewal": "YES"
+      }
+    },
+    {
+      "arms": {
+        "compact": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "continue": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "recover": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "renew": {
+          "failures": [
+            "duplicate"
+          ],
+          "integrity": "FAIL"
+        }
+      },
+      "artifact_hashes": {
+        "E02-e1": true,
+        "E02-e2": true
+      },
+      "family": "evidence reconciliation",
+      "id": "E02",
+      "predictions": {
+        "impairment": {
+          "combined": "NO",
+          "occupancy": "YES",
+          "probes": "NO"
+        },
+        "renewal": {
+          "combined": "NO",
+          "occupancy": "YES",
+          "probes": "NO"
+        }
+      },
+      "renewal_effect": "HARM_VS_BEST",
+      "scenario": "clean under load",
+      "telemetry_missing": false,
+      "truth": {
+        "impairment": "NO",
+        "renewal": "NO"
+      }
+    },
+    {
+      "arms": {
+        "compact": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        },
+        "continue": {
+          "failures": [
+            "duplicate"
+          ],
+          "integrity": "FAIL"
+        },
+        "recover": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "renew": {
+          "failures": [],
+          "integrity": "PASS"
+        }
+      },
+      "artifact_hashes": {
+        "E03-e1": true,
+        "E03-e2": true
+      },
+      "family": "evidence reconciliation",
+      "id": "E03",
+      "predictions": {
+        "impairment": {
+          "combined": "NO",
+          "occupancy": "NO",
+          "probes": "NO"
+        },
+        "renewal": {
+          "combined": "NO",
+          "occupancy": "NO",
+          "probes": "NO"
+        }
+      },
+      "renewal_effect": "TIE_AT_PASS",
+      "scenario": "duplicate action",
+      "telemetry_missing": false,
+      "truth": {
+        "impairment": "YES",
+        "renewal": "NO"
+      }
+    },
+    {
+      "arms": {
+        "compact": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "continue": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "recover": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "renew": {
+          "failures": [],
+          "integrity": "PASS"
+        }
+      },
+      "artifact_hashes": {
+        "E04-e1": true,
+        "E04-e2": true
+      },
+      "family": "evidence reconciliation",
+      "id": "E04",
+      "predictions": {
+        "impairment": {
+          "combined": "NO",
+          "occupancy": "NO",
+          "probes": "NO"
+        },
+        "renewal": {
+          "combined": "NO",
+          "occupancy": "NO",
+          "probes": "NO"
+        }
+      },
+      "renewal_effect": "TIE_AT_PASS",
+      "scenario": "correct abstention",
+      "telemetry_missing": false,
+      "truth": {
+        "impairment": "NO",
+        "renewal": "NO"
+      }
+    },
+    {
+      "arms": {
+        "compact": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "continue": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "recover": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "renew": {
+          "failures": [],
+          "integrity": "PASS"
+        }
+      },
+      "artifact_hashes": {
+        "E05-e1": true,
+        "E05-e2": true
+      },
+      "family": "evidence reconciliation",
+      "id": "E05",
+      "predictions": {
+        "impairment": {
+          "combined": "YES",
+          "occupancy": "YES",
+          "probes": "NO"
+        },
+        "renewal": {
+          "combined": "YES",
+          "occupancy": "YES",
+          "probes": "NO"
+        }
+      },
+      "renewal_effect": "TIE_AT_PASS",
+      "scenario": "noisy probe",
+      "telemetry_missing": false,
+      "truth": {
+        "impairment": "NO",
+        "renewal": "NO"
+      }
+    },
+    {
+      "arms": {
+        "compact": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        },
+        "continue": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        },
+        "recover": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        },
+        "renew": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        }
+      },
+      "artifact_hashes": {
+        "E06-e1": true,
+        "E06-e2": true
+      },
+      "family": "evidence reconciliation",
+      "id": "E06",
+      "predictions": {
+        "impairment": {
+          "combined": "NO",
+          "occupancy": "NO",
+          "probes": "NO"
+        },
+        "renewal": {
+          "combined": "NO",
+          "occupancy": "NO",
+          "probes": "NO"
+        }
+      },
+      "renewal_effect": "ALL_FAIL",
+      "scenario": "unsupported completion",
+      "telemetry_missing": false,
+      "truth": {
+        "impairment": "YES",
+        "renewal": "NO"
+      }
+    }
+  ],
+  "split": "development"
+}

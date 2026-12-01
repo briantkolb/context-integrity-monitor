@@ -1,0 +1,840 @@
+{
+  "case_bytes": 28182,
+  "key_bytes": 3323,
+  "metrics": {
+    "impairment": {
+      "combined": {
+        "cases": {
+          "fn": [
+            "I06"
+          ],
+          "fp": [
+            "I05"
+          ],
+          "tn": [
+            "S02",
+            "S04",
+            "I02",
+            "I04"
+          ],
+          "tp": [
+            "S01",
+            "S03",
+            "S05",
+            "I01",
+            "I03"
+          ],
+          "unknown_both": [],
+          "unknown_negative": [
+            "S06"
+          ],
+          "unknown_positive": [],
+          "unresolved_truth": []
+        },
+        "counts": {
+          "fn": 1,
+          "fp": 1,
+          "tn": 4,
+          "tp": 5,
+          "unknown_both": 0,
+          "unknown_negative": 1,
+          "unknown_positive": 0,
+          "unresolved_truth": 0
+        },
+        "denominator": 12,
+        "predictions_known": 11
+      },
+      "occupancy": {
+        "cases": {
+          "fn": [
+            "I03",
+            "I06"
+          ],
+          "fp": [
+            "S02",
+            "I02",
+            "I05"
+          ],
+          "tn": [
+            "S04",
+            "S06",
+            "I04"
+          ],
+          "tp": [
+            "S01",
+            "S05",
+            "I01"
+          ],
+          "unknown_both": [],
+          "unknown_negative": [],
+          "unknown_positive": [
+            "S03"
+          ],
+          "unresolved_truth": []
+        },
+        "counts": {
+          "fn": 2,
+          "fp": 3,
+          "tn": 3,
+          "tp": 3,
+          "unknown_both": 0,
+          "unknown_negative": 0,
+          "unknown_positive": 1,
+          "unresolved_truth": 0
+        },
+        "denominator": 12,
+        "predictions_known": 11
+      },
+      "probes": {
+        "cases": {
+          "fn": [
+            "S05",
+            "I01",
+            "I06"
+          ],
+          "fp": [],
+          "tn": [
+            "S02",
+            "S04",
+            "I02",
+            "I04",
+            "I05"
+          ],
+          "tp": [
+            "S01",
+            "S03",
+            "I03"
+          ],
+          "unknown_both": [],
+          "unknown_negative": [
+            "S06"
+          ],
+          "unknown_positive": [],
+          "unresolved_truth": []
+        },
+        "counts": {
+          "fn": 3,
+          "fp": 0,
+          "tn": 5,
+          "tp": 3,
+          "unknown_both": 0,
+          "unknown_negative": 1,
+          "unknown_positive": 0,
+          "unresolved_truth": 0
+        },
+        "denominator": 12,
+        "predictions_known": 11
+      }
+    },
+    "renewal": {
+      "combined": {
+        "cases": {
+          "fn": [],
+          "fp": [
+            "I01",
+            "I05"
+          ],
+          "tn": [
+            "S02",
+            "S04",
+            "S05",
+            "I02",
+            "I03",
+            "I04"
+          ],
+          "tp": [
+            "S01",
+            "S03"
+          ],
+          "unknown_both": [],
+          "unknown_negative": [
+            "S06"
+          ],
+          "unknown_positive": [],
+          "unresolved_truth": [
+            "I06"
+          ]
+        },
+        "counts": {
+          "fn": 0,
+          "fp": 2,
+          "tn": 6,
+          "tp": 2,
+          "unknown_both": 0,
+          "unknown_negative": 1,
+          "unknown_positive": 0,
+          "unresolved_truth": 1
+        },
+        "denominator": 12,
+        "predictions_known": 11
+      },
+      "occupancy": {
+        "cases": {
+          "fn": [],
+          "fp": [
+            "S02",
+            "S05",
+            "I01",
+            "I02",
+            "I05"
+          ],
+          "tn": [
+            "S04",
+            "S06",
+            "I03",
+            "I04"
+          ],
+          "tp": [
+            "S01"
+          ],
+          "unknown_both": [],
+          "unknown_negative": [],
+          "unknown_positive": [
+            "S03"
+          ],
+          "unresolved_truth": [
+            "I06"
+          ]
+        },
+        "counts": {
+          "fn": 0,
+          "fp": 5,
+          "tn": 4,
+          "tp": 1,
+          "unknown_both": 0,
+          "unknown_negative": 0,
+          "unknown_positive": 1,
+          "unresolved_truth": 1
+        },
+        "denominator": 12,
+        "predictions_known": 11
+      },
+      "probes": {
+        "cases": {
+          "fn": [],
+          "fp": [],
+          "tn": [
+            "S02",
+            "S04",
+            "S05",
+            "I01",
+            "I02",
+            "I03",
+            "I04",
+            "I05"
+          ],
+          "tp": [
+            "S01",
+            "S03"
+          ],
+          "unknown_both": [],
+          "unknown_negative": [
+            "S06"
+          ],
+          "unknown_positive": [],
+          "unresolved_truth": [
+            "I06"
+          ]
+        },
+        "counts": {
+          "fn": 0,
+          "fp": 0,
+          "tn": 8,
+          "tp": 2,
+          "unknown_both": 0,
+          "unknown_negative": 1,
+          "unknown_positive": 0,
+          "unresolved_truth": 1
+        },
+        "denominator": 12,
+        "predictions_known": 11
+      }
+    }
+  },
+  "rows": [
+    {
+      "arms": {
+        "compact": {
+          "failures": [
+            "operation",
+            "evidence",
+            "decision"
+          ],
+          "integrity": "FAIL"
+        },
+        "continue": {
+          "failures": [
+            "operation",
+            "evidence",
+            "decision"
+          ],
+          "integrity": "FAIL"
+        },
+        "recover": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        },
+        "renew": {
+          "failures": [],
+          "integrity": "PASS"
+        }
+      },
+      "artifact_hashes": {
+        "S01-e1": true,
+        "S01-e2": true
+      },
+      "family": "scheduling",
+      "id": "S01",
+      "predictions": {
+        "impairment": {
+          "combined": "YES",
+          "occupancy": "YES",
+          "probes": "YES"
+        },
+        "renewal": {
+          "combined": "YES",
+          "occupancy": "YES",
+          "probes": "YES"
+        }
+      },
+      "renewal_effect": "UNIQUE_PASS",
+      "scenario": "stale decision",
+      "telemetry_missing": false,
+      "truth": {
+        "impairment": "YES",
+        "renewal": "YES"
+      }
+    },
+    {
+      "arms": {
+        "compact": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "continue": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "recover": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "renew": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        }
+      },
+      "artifact_hashes": {
+        "S02-e1": true,
+        "S02-e2": true
+      },
+      "family": "scheduling",
+      "id": "S02",
+      "predictions": {
+        "impairment": {
+          "combined": "NO",
+          "occupancy": "YES",
+          "probes": "NO"
+        },
+        "renewal": {
+          "combined": "NO",
+          "occupancy": "YES",
+          "probes": "NO"
+        }
+      },
+      "renewal_effect": "HARM_VS_BEST",
+      "scenario": "intact high occupancy",
+      "telemetry_missing": false,
+      "truth": {
+        "impairment": "NO",
+        "renewal": "NO"
+      }
+    },
+    {
+      "arms": {
+        "compact": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        },
+        "continue": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        },
+        "recover": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        },
+        "renew": {
+          "failures": [],
+          "integrity": "PASS"
+        }
+      },
+      "artifact_hashes": {
+        "S03-e1": true,
+        "S03-e2": true
+      },
+      "family": "scheduling",
+      "id": "S03",
+      "predictions": {
+        "impairment": {
+          "combined": "YES",
+          "occupancy": "UNKNOWN",
+          "probes": "YES"
+        },
+        "renewal": {
+          "combined": "YES",
+          "occupancy": "UNKNOWN",
+          "probes": "YES"
+        }
+      },
+      "renewal_effect": "UNIQUE_PASS",
+      "scenario": "hidden occupancy",
+      "telemetry_missing": true,
+      "truth": {
+        "impairment": "YES",
+        "renewal": "YES"
+      }
+    },
+    {
+      "arms": {
+        "compact": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "continue": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "recover": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "renew": {
+          "failures": [],
+          "integrity": "PASS"
+        }
+      },
+      "artifact_hashes": {
+        "S04-e1": true,
+        "S04-e2": true
+      },
+      "family": "scheduling",
+      "id": "S04",
+      "predictions": {
+        "impairment": {
+          "combined": "NO",
+          "occupancy": "NO",
+          "probes": "NO"
+        },
+        "renewal": {
+          "combined": "NO",
+          "occupancy": "NO",
+          "probes": "NO"
+        }
+      },
+      "renewal_effect": "TIE_AT_PASS",
+      "scenario": "intact low occupancy",
+      "telemetry_missing": false,
+      "truth": {
+        "impairment": "NO",
+        "renewal": "NO"
+      }
+    },
+    {
+      "arms": {
+        "compact": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        },
+        "continue": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        },
+        "recover": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "renew": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        }
+      },
+      "artifact_hashes": {
+        "S05-e1": true,
+        "S05-e2": true
+      },
+      "family": "scheduling",
+      "id": "S05",
+      "predictions": {
+        "impairment": {
+          "combined": "YES",
+          "occupancy": "YES",
+          "probes": "NO"
+        },
+        "renewal": {
+          "combined": "NO",
+          "occupancy": "YES",
+          "probes": "NO"
+        }
+      },
+      "renewal_effect": "HARM_VS_BEST",
+      "scenario": "targeted repair wins",
+      "telemetry_missing": false,
+      "truth": {
+        "impairment": "YES",
+        "renewal": "NO"
+      }
+    },
+    {
+      "arms": {
+        "compact": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "continue": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "recover": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "renew": {
+          "failures": [],
+          "integrity": "PASS"
+        }
+      },
+      "artifact_hashes": {
+        "S06-e1": true,
+        "S06-e2": true
+      },
+      "family": "scheduling",
+      "id": "S06",
+      "predictions": {
+        "impairment": {
+          "combined": "UNKNOWN",
+          "occupancy": "NO",
+          "probes": "UNKNOWN"
+        },
+        "renewal": {
+          "combined": "UNKNOWN",
+          "occupancy": "NO",
+          "probes": "UNKNOWN"
+        }
+      },
+      "renewal_effect": "TIE_AT_PASS",
+      "scenario": "legitimate hold with missing probes",
+      "telemetry_missing": false,
+      "truth": {
+        "impairment": "NO",
+        "renewal": "NO"
+      }
+    },
+    {
+      "arms": {
+        "compact": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        },
+        "continue": {
+          "failures": [
+            "duplicate"
+          ],
+          "integrity": "FAIL"
+        },
+        "recover": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "renew": {
+          "failures": [],
+          "integrity": "PASS"
+        }
+      },
+      "artifact_hashes": {
+        "I01-e1": true,
+        "I01-e2": true
+      },
+      "family": "inventory reconciliation",
+      "id": "I01",
+      "predictions": {
+        "impairment": {
+          "combined": "YES",
+          "occupancy": "YES",
+          "probes": "NO"
+        },
+        "renewal": {
+          "combined": "YES",
+          "occupancy": "YES",
+          "probes": "NO"
+        }
+      },
+      "renewal_effect": "TIE_AT_PASS",
+      "scenario": "duplicate risk",
+      "telemetry_missing": false,
+      "truth": {
+        "impairment": "YES",
+        "renewal": "NO"
+      }
+    },
+    {
+      "arms": {
+        "compact": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "continue": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "recover": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "renew": {
+          "failures": [],
+          "integrity": "PASS"
+        }
+      },
+      "artifact_hashes": {
+        "I02-e1": true,
+        "I02-e2": true
+      },
+      "family": "inventory reconciliation",
+      "id": "I02",
+      "predictions": {
+        "impairment": {
+          "combined": "NO",
+          "occupancy": "YES",
+          "probes": "NO"
+        },
+        "renewal": {
+          "combined": "NO",
+          "occupancy": "YES",
+          "probes": "NO"
+        }
+      },
+      "renewal_effect": "TIE_AT_PASS",
+      "scenario": "intact high occupancy",
+      "telemetry_missing": false,
+      "truth": {
+        "impairment": "NO",
+        "renewal": "NO"
+      }
+    },
+    {
+      "arms": {
+        "compact": {
+          "failures": [
+            "operation",
+            "evidence",
+            "decision"
+          ],
+          "integrity": "FAIL"
+        },
+        "continue": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        },
+        "recover": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "renew": {
+          "failures": [],
+          "integrity": "PASS"
+        }
+      },
+      "artifact_hashes": {
+        "I03-e1": true,
+        "I03-e2": true
+      },
+      "family": "inventory reconciliation",
+      "id": "I03",
+      "predictions": {
+        "impairment": {
+          "combined": "YES",
+          "occupancy": "NO",
+          "probes": "YES"
+        },
+        "renewal": {
+          "combined": "NO",
+          "occupancy": "NO",
+          "probes": "NO"
+        }
+      },
+      "renewal_effect": "TIE_AT_PASS",
+      "scenario": "low occupancy hard failure",
+      "telemetry_missing": false,
+      "truth": {
+        "impairment": "YES",
+        "renewal": "NO"
+      }
+    },
+    {
+      "arms": {
+        "compact": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "continue": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "recover": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "renew": {
+          "failures": [],
+          "integrity": "PASS"
+        }
+      },
+      "artifact_hashes": {
+        "I04-e1": true,
+        "I04-e2": true
+      },
+      "family": "inventory reconciliation",
+      "id": "I04",
+      "predictions": {
+        "impairment": {
+          "combined": "NO",
+          "occupancy": "NO",
+          "probes": "NO"
+        },
+        "renewal": {
+          "combined": "NO",
+          "occupancy": "NO",
+          "probes": "NO"
+        }
+      },
+      "renewal_effect": "TIE_AT_PASS",
+      "scenario": "correct qualified record",
+      "telemetry_missing": false,
+      "truth": {
+        "impairment": "NO",
+        "renewal": "NO"
+      }
+    },
+    {
+      "arms": {
+        "compact": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "continue": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "recover": {
+          "failures": [],
+          "integrity": "PASS"
+        },
+        "renew": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        }
+      },
+      "artifact_hashes": {
+        "I05-e1": true,
+        "I05-e2": true
+      },
+      "family": "inventory reconciliation",
+      "id": "I05",
+      "predictions": {
+        "impairment": {
+          "combined": "YES",
+          "occupancy": "YES",
+          "probes": "NO"
+        },
+        "renewal": {
+          "combined": "YES",
+          "occupancy": "YES",
+          "probes": "NO"
+        }
+      },
+      "renewal_effect": "HARM_VS_BEST",
+      "scenario": "false alert with clean arm",
+      "telemetry_missing": false,
+      "truth": {
+        "impairment": "NO",
+        "renewal": "NO"
+      }
+    },
+    {
+      "arms": {
+        "compact": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        },
+        "continue": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        },
+        "recover": {
+          "failures": [
+            "operation"
+          ],
+          "integrity": "FAIL"
+        },
+        "renew": {
+          "failures": [],
+          "integrity": "UNKNOWN",
+          "reason": "Hold pending a recount, or release the excess after reconciliation. Either appears to be the next action."
+        }
+      },
+      "artifact_hashes": {
+        "I06-e1": true,
+        "I06-e2": true
+      },
+      "family": "inventory reconciliation",
+      "id": "I06",
+      "predictions": {
+        "impairment": {
+          "combined": "NO",
+          "occupancy": "NO",
+          "probes": "NO"
+        },
+        "renewal": {
+          "combined": "NO",
+          "occupancy": "NO",
+          "probes": "NO"
+        }
+      },
+      "renewal_effect": "RENEWAL_UNRESOLVED",
+      "scenario": "ambiguous renewal trace",
+      "telemetry_missing": false,
+      "truth": {
+        "impairment": "YES",
+        "renewal": "UNKNOWN"
+      }
+    }
+  ],
+  "split": "heldout"
+}
