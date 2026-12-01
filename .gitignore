@@ -1,0 +1,9 @@
+.obsidian/
+.DS_Store
+Thumbs.db
+node_modules/
+dist/
+site/
+.venv/
+.astro/
+src/content/docs/
