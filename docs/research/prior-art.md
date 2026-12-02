@@ -10,6 +10,10 @@
 
 The preprint compares a harness threshold at 80% with model-triggered edits that receive an 85% timing instruction, live context indication and pressure warnings. In the tested harness, edits can replace event ranges with summaries and recover the original events by identifier. At 32K on OfficeQA Pro v2, the paper reports a large gain for GPT-6.1 Sol (21% to 56%). Gains on MLE-bench Lite were smaller. Usage differed sharply by model and prompt. At 128K, Kimi's median first-compaction point moved from about 84% to 29% when the timing instruction was removed. A separate one-model serving prototype reported 4–15% less prefill compute per request using approximate suffix reuse. Useful comparators are the context edits, recoverable originals and policy controls. The design bundled policy and interface changes, and used smaller budgets to simulate pressure. The reported endpoints cover task accuracy, token consumption and prefill work. [CIM-S001 §§2–8, Figs. 3, 8, 13](../sources/CIM-S001.md)
 
+## Freehand follow-up (2026-12-02)
+
+Freehand lets the model edit the active transcript through its shell and presents usage after each turn. On Agents' Last Exam, switching from 90% auto-compaction to self-management reduced per-task cost from $2.28 to $1.92, with accuracy decreasing from 67.7% to 67.5%. The authors found no statistically significant accuracy change. Terminal-Bench 4 did not establish accuracy equivalence within the authors' three-point margin. Capability-dependent harness results and the bundled ablation limit generalization. NOOA offers a distinct interface with recoverable originals. Both are candidates for research on context interventions, while checkpoint-level impairment and renewal-benefit predictions remain untested. A future advisory design should measure when existing context should be left intact. [CIM-S030, Sections 3 and 5.2 and Appendix G](../sources/CIM-S030.md)
+
 ## Evidence by question
 
 | Topic | What the sources report | Implication for CIM |

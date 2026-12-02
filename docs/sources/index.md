@@ -37,3 +37,4 @@ See the [source template](../templates/source.md) and [prior-art synthesis](../r
 | [CIM-S027 · Automatic Prefix Caching](CIM-S027.md) | open-source documentation | official documentation |
 | [CIM-S028 · NVIDIA Labs Object-Oriented Agents](CIM-S028.md) | open-source repository | official repository documentation |
 | [CIM-S029 · ContextBench: A Benchmark for Context Retrieval in Coding Agents](CIM-S029.md) | research preprint | abstract |
+| [CIM-S030 — Freehand: The Bitter Lesson Comes to Agent Harnesses](CIM-S030.md) | industry research preprint | full text and official repository documentation |

@@ -9,3 +9,8 @@
 | RQ5. Do cheaper recovery actions suffice? | H05. Targeted evidence recovery matches renewal on a preregistered subset of stale-decision failures with lower overhead. Worse integrity or higher overhead counts against H05. | Untested |
 
 Define exact thresholds and equivalence margins before each study, using only development examples. Treat severe omissions, mistaken permissions, unsupported evidence and repeated work as separate failure types. Score both detection and intervention. The same checkpoint can be genuinely degraded and still gain nothing from renewal.
+
+## Exploratory directions
+
+- **Composition beyond occupancy.** Compare equal occupancy with different active category shares and equal shares with different evidence relevance. [Claude Code diagnostics](claude-context-diagnostics.md) may support client-side calibration. Evaluate prediction of continuation impairment and intervention benefit separately.
+- **Selective compression.** Test whether removing conversational filler and low-information tokens reduces context use while preserving the required action and evidence. LLMLingua, Selective Context and speech-disfluency removal are prior-art leads for future review. Preserve semantically consequential corrections, conditions and uncertainty.
