@@ -16,3 +16,7 @@ The review used official documentation and verified the installed local CLI vers
 At comparable occupancy, compare occupancy-only and the existing Context Health Detector with a prespecified composition model. Candidate inputs include the share of used tokens in tool results and attachments, tool and instruction overhead, recent shifts in message composition, and a change in memory or instruction load at a comparable budget. Preserve the raw counts, active denominator, category semantics, measurement method and whether items were deferred, buffered or unobserved. Item paths and server names need not leave the evaluator.
 
 Independently label current versus superseded or irrelevant evidence in a controlled fixture. A tool result can contain the decisive record, and a small instruction block can carry a governing constraint. Test separately whether categories improve prediction of a continuation error and whether they identify cases where an intervention improves the next action. Use equal-fill cases with different composition, and same-composition cases with different semantic relevance. Keep the existing behavioral detector features and comparators. Check whether diagnostics change the state, invoke additional requests or affect subsequent observations before treating them as passive.
+
+## Follow-up
+
+[Three Desktop startup observations](cim-004-startup.md) compare the Context card with request-level usage and local deferred tool inventories.

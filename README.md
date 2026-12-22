@@ -10,7 +10,7 @@ An experimental research project on context integrity and operational reliabilit
 - [Implementation inventory](docs/research/implementations.md)
 - [Development journal](docs/journal.md)
 
-For Obsidian, open this repository directory as a vault and start at `docs/index.md`. Notes use relative Markdown links and YAML metadata on source cards. The draft website architecture is described in the [publishing proposal](docs/publishing.md).
+For Obsidian, open this repository directory as a vault and start at `docs/index.md`. Notes use relative Markdown links and YAML metadata on source cards. The [research site](https://briantkolb.github.io/context-integrity-monitor/) uses GitHub Pages and Starlight.
 
 See [licensing and attribution](LICENSE.md).
 
@@ -19,3 +19,5 @@ To preview the documentation, use Node.js 24, run **npm ci --ignore-scripts** an
 [CIM-002 findings](docs/research/cim-002/findings.md) and [reproduction materials](docs/research/cim-002/reproduce.md) are available in this edition.
 
 [CIM-003A paired feasibility](docs/research/cim-003a-feasibility.md) reports the first hosted checkpoint. Both arms passed, with no demonstrated operational advantage from renewal.
+
+[CIM-004 startup observations](docs/research/cim-004-startup.md) compare three Claude Desktop readings with first-response input. The headline totals agree within rounding. The Messages breakdown remains unresolved.

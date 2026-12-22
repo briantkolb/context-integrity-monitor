@@ -12,6 +12,7 @@ How can an agent tell when a fresh context window will help, and how can a succe
 - [CIM-002 synthetic findings](research/cim-002/findings.md)
 - [CIM-002 reproduction materials](research/cim-002/reproduce.md)
 - [CIM-003A paired feasibility](research/cim-003a-feasibility.md)
+- [CIM-004 startup observations](research/cim-004-startup.md)
 - [Claude Code context diagnostics](research/claude-context-diagnostics.md)
 - [Experimental protocol template](templates/protocol.md)
 - [Findings template](templates/findings.md)

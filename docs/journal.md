@@ -17,3 +17,15 @@ RC2 was published with the original [CIM-002 findings](research/cim-002/findings
 [CIM-003A](research/cim-003a-feasibility.md) captured two recommendations on one synthetic checkpoint. Native continuation and clean-root renewal both passed, with no demonstrated operational advantage from renewal. Pre-action occupancy and unobservable provider activity remain UNKNOWN.
 
 The RC3 review candidate adds the CIM-003A report, the [Freehand source review](sources/CIM-S030.md) and [Claude Code context diagnostics assessment](research/claude-context-diagnostics.md). Freehand informs intervention comparator design. The Claude Code assessment identifies client and retrospective usage boundaries for future composition calibration.
+
+## 2026-12-02 · RC3 published
+
+The public repository and research site now carry RC3, including CIM-003A, the Freehand review and Claude Code diagnostics. CIM-003B remains at the preparation stage. No hosted challenge was dispatched.
+
+## 2026-12-03 · First-response usage recovered
+
+We matched the previous evening's three Desktop readings to one logged request apiece. The headline totals agreed with input to displayed precision. The Messages category remained unexplained.
+
+## 2026-12-21 · Startup inventory review
+
+The [CIM-004 startup observations](research/cim-004-startup.md) compare the initial deferred lists with the later cards. One inventory was missing 39 MCP names relative to its card count. In the two Opus sessions, the lists differed by only one name while Messages differed by about 1,400 tokens. The planned 96-tool comparison will measure input and Messages independently. CIM-004A remains parked. RC4 is a local review candidate.
